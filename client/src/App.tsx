@@ -15,7 +15,12 @@ function App() {
   const { connect, disconnect } = useWebSocket();
 
   useEffect(() => {
-    const ws = connect('ws://localhost:4567');
+    // 使用当前页面地址自动构建 WebSocket 连接
+    const protocol = window.location.protocol === 'https:' ? 'wss:' : 'ws:';
+    const host = window.location.host;
+    const wsUrl = `${protocol}//${host}`;
+    
+    const ws = connect(wsUrl);
     
     ws.onopen = () => {
       setIsConnected(true);

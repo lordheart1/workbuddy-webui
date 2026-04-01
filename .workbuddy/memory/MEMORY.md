@@ -11,3 +11,8 @@
 - **构建命令**：`cd client && npx vite build`
 - **功能模块**：文件管理、AI聊天、Web终端、任务管理、系统状态栏
 - **防火墙**：需管理员权限运行 `New-NetFirewallRule -DisplayName "WorkBuddy WebUI" -Direction Inbound -Protocol TCP -LocalPort 4567 -Action Allow`
+
+## GitHub 仓库（2026-04-01）
+- **地址**：https://github.com/lordheart1/workbuddy-webui
+- **已推送分支**：main
+- **提交记录**：9c75913

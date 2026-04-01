@@ -24,7 +24,9 @@ function ChatPanel() {
 
   // 连接 WebSocket
   useEffect(() => {
-    const ws = new WebSocket('ws://localhost:4567');
+    const protocol = window.location.protocol === 'https:' ? 'wss:' : 'ws:';
+    const host = window.location.host;
+    const ws = new WebSocket(`${protocol}//${host}`);
     wsRef.current = ws;
 
     ws.onmessage = (event) => {
